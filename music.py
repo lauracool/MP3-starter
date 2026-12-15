@@ -45,3 +45,8 @@ label.pack(pady=10)
 window.configure(bg="#f0f4f8")     # window background
 window.resizable(False, False)     # lock the size
 label.config(fg="red")
+
+import pygame
+playlist = {
+    
+}
