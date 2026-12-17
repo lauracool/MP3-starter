@@ -37,8 +37,11 @@ submit.pack(pady=10)
 
 window.mainloop()
 
-import pygame
-pygame.mixer.music.load
 playlist = {
-    
+    "song" : ""
+
 }
+
+import pygame
+def load():
+    pygame.mixer.music.load()
